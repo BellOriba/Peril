@@ -6,7 +6,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/bootdotdev/learn-pub-sub-starter/internal/routing"
+	"github.com/BellOriba/Peril/internal/routing"
 )
 
 const logsFile = "game.log"
